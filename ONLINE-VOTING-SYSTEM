@@ -1,0 +1,22 @@
+// Online Voting System
+
+let candidates = {
+    "A": 0,
+    "B": 0,
+    "C": 0
+};
+
+let name = prompt("Enter your name:");
+let vote = prompt("Vote for candidate A, B, or C:").toUpperCase();
+
+if (candidates[vote] !== undefined) {
+    candidates[vote]++;
+    console.log("Thank you, " + name + "! Your vote has been recorded.");
+} else {
+    console.log("Invalid candidate.");
+}
+
+console.log("\nVoting Results:");
+console.log("Candidate A:", candidates.A);
+console.log("Candidate B:", candidates.B);
+console.log("Candidate C:", candidates.C);
